@@ -54,21 +54,66 @@
 
 ---
 
-## 🚀 Featured Projects
 
-- **[Docster (VS Code Extension)](https://marketplace.visualstudio.com/)**  
-  ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)  
-  *A developer tool built and published to the VS Code Marketplace designed to streamline documentation workflows, improve code readability, and boost developer productivity inside the editor.*
+## 🚀 Projects
 
-- **[Java Swing Book Management Application](https://github.com/rajan21045/Java-Swing-Book-Management-Application)**  
-  ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)  
-  *A GUI desktop application engineered with Java Swing and MySQL database. Implements complete CRUD operations for real-time inventory management, data validation, and persistent storage.*
+### 📄 [Docster](https://marketplace.visualstudio.com/items?itemName=RajanPoudel.docster)
+**VS Code Extension | Developer Productivity Tool**
 
-- **[Food Ordering System](https://github.com/rajan21045/Food-Ordering-System)**  
-  ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)  
-  *A clean, responsive front-end user interface for online food ordering. Focuses on intuitive UX design, modern visual layout structure, and seamless cross-device CSS styling.*
+Docster is a Visual Studio Code extension designed to simplify code documentation and help developers maintain better-documented codebases. It automatically generates language-appropriate documentation comment templates, identifies functions missing documentation, and generates Markdown documentation for individual files or entire projects.
+
+**Key Features:**
+- Add documentation comments with function parameters automatically listed.
+- Detect undocumented functions with warning indicators.
+- Quickly add missing comments using VS Code Quick Fix.
+- Generate Markdown documentation for the current file.
+- Scan the workspace and generate a `DOCS.md` file for the project.
+- Support 10 programming languages: JavaScript, TypeScript, Dart, Python, Java, C, C++, C#, Go, and PHP.
+- Work without AI services, API keys, or external AI dependencies.
+
+**Technologies:** JavaScript, VS Code Extension API, Language-Specific Documentation Standards
+
+[Marketplace](https://marketplace.visualstudio.com/items?itemName=RajanPoudel.docster) · [GitHub Repository](https://github.com/rajan21045/Docster)
 
 ---
+
+### 🍔 [Food Ordering System](https://github.com/rajan21045/Food-Ordering-System)
+**Web Development | Responsive Front-End Interface**
+
+A responsive food delivery interface built to practice front-end web development and create a clean, user-friendly food ordering experience. The project focuses on structuring web pages, styling interface components, and presenting food-related content in an accessible layout across different screen sizes.
+
+**Key Features:**
+- Responsive layout for different screen sizes.
+- Structured presentation of food and ordering-related content.
+- Custom styling for a consistent user interface.
+- Organized HTML and CSS for maintainability.
+
+**Technologies:** HTML5, CSS3
+
+[GitHub Repository](https://github.com/rajan21045/Food-Ordering-System)
+
+---
+
+### 📚 [Java Swing Book Management Application](https://github.com/rajan21045/Java-Swing-Book-Management-Application)
+**Desktop Application | Database Management System**
+
+A Java desktop application built with Java Swing and MySQL to manage book-related records. The project demonstrates how a graphical user interface can interact with a relational database to perform essential data management operations.
+
+**Key Features:**
+- Create and insert book records.
+- View and retrieve stored records.
+- Update existing book information.
+- Delete records when they are no longer needed.
+- Connect a Java Swing interface to a MySQL database.
+- Practice CRUD operations and database integration.
+
+**Technologies:** Java, Java Swing, MySQL, JDBC
+
+[GitHub Repository](https://github.com/rajan21045/Java-Swing-Book-Management-Application)
+
+
+---
+
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=rajan21045&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
