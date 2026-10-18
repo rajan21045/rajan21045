@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:1a1a2e,100:16213e&height=180&section=header&text=RAJAN%20POUDEL&fontSize=52&fontColor=e8d5b7&animation=fadeIn&fontAlignY=42&desc=BCA%20Student%20·%20Developer%20·%20UI/UX%20Designer&descSize=14&descAlignY=68&descColor=8a8a9a" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:1a1a2e,100:16213e&height=180&section=header&text=RAJAN%20POUDEL&fontSize=52&fontColor=e8d5b7&animation=fadeIn&fontAlignY=42&desc=BCA%20Student%20·%20Aspiring%20Developer%20·%20UI/UX%20Designer&descSize=14&descAlignY=68&descColor=8a8a9a" width="100%"/>
 </div>
 
 ---
@@ -52,15 +52,21 @@
 ![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=canva&logoColor=white)
 
---- 
+---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-- **[Food Ordering System](https://github.com/rajan21045/Food-Ordering-System)**  
-  A responsive front-end food delivery UI made with HTML & CSS.
+- **[Docster (VS Code Extension)](https://marketplace.visualstudio.com/)**  
+  ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)  
+  *A developer tool built and published to the VS Code Marketplace designed to streamline documentation workflows, improve code readability, and boost developer productivity inside the editor.*
 
 - **[Java Swing Book Management Application](https://github.com/rajan21045/Java-Swing-Book-Management-Application)**  
-  A desktop application built with Java Swing & MySQL (CRUD).
+  ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)  
+  *A GUI desktop application engineered with Java Swing and MySQL database. Implements complete CRUD operations for real-time inventory management, data validation, and persistent storage.*
+
+- **[Food Ordering System](https://github.com/rajan21045/Food-Ordering-System)**  
+  ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)  
+  *A clean, responsive front-end user interface for online food ordering. Focuses on intuitive UX design, modern visual layout structure, and seamless cross-device CSS styling.*
 
 ---
 
@@ -73,9 +79,8 @@
 
 ## ✨ Daily Dev Quote
 
- 
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
- 
+
 <br/>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0a0a0a&height=100&section=footer" width="100%"/>
